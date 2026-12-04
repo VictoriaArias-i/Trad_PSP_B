@@ -1,0 +1,26 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Archivos del juego (derechos de autor): nunca subir
+*.iso
+*.cpk
+*.bin
+*.prx
+install/
+
+# Datos de trabajo (texto del juego y glosario propio)
+glosario.json
+trad_paginas.json
+mt_paginas.json
+config.json
+informe_paginas.txt
+*.log
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.bak
+*.tmp
